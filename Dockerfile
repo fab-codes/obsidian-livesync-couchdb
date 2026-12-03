@@ -6,7 +6,7 @@
 # cannot. To move to a newer version, change the tag AND the digest together
 # (README, "Updating the image"). Dependabot does both in the same pull
 # request: see .github/dependabot.yml.
-FROM couchdb:3.5.3@sha256:907eab5b7e55ab7cfd241d39b90b2a335ea40bef82acee5a37388c08bf201dda
+FROM couchdb:3.5.3@sha256:0ba6b4b8dd823232185fa2c7de04634b925be62f97c9b7cbece7dd9119470e17
 
 # An inherited label cannot be removed, only replaced: without this override
 # the image stays attributed to the CouchDB developers.
